@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>会译纪 HuiYiJi · Privacy-First AI Meeting Notes</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --card: #ffffff;
+      --text: #141923;
+      --muted: #5a6477;
+      --accent: #2554ca;
+      --accent-soft: #e9effd;
+      --border: rgba(20, 25, 35, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1218;
+        --card: #181c24;
+        --text: #f1f4fa;
+        --muted: #98a2b3;
+        --accent: #6c98ff;
+        --accent-soft: rgba(108, 152, 255, 0.14);
+        --border: rgba(255, 255, 255, 0.09);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 36px; }
+    .brand { font-size: 18px; font-weight: 700; text-decoration: none; color: var(--text); }
+    nav { display: flex; align-items: center; gap: 14px; font-size: 14px; flex-wrap: wrap; }
+    nav a { color: var(--muted); text-decoration: none; }
+    nav a:hover { color: var(--accent); }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px;
+      margin-bottom: 20px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { margin: 0 0 12px; font-size: 30px; line-height: 1.25; }
+    p.lead { margin: 0; color: var(--muted); font-size: 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 20px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .card h2 { margin: 0 0 8px; font-size: 16px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; }
+    footer { margin-top: 40px; font-size: 13px; color: var(--muted); text-align: center; }
+    footer a { color: var(--accent); text-decoration: none; }
+    body:not(.en) [data-lang="en"] { display: none !important; }
+    body.en [data-lang="zh"] { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html">会译纪 · HuiYiJi</a>
+      <nav>
+        <a href="privacy.html"><span data-lang="zh">隐私政策</span><span data-lang="en">Privacy</span></a>
+        <a href="support.html"><span data-lang="zh">技术支持</span><span data-lang="en">Support</span></a>
+        <button class="lang-btn" id="toggleLang" type="button">EN / 中文</button>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="badge" data-lang="zh">数据全本地 · 自备 API Key · iOS + Windows</div>
+      <div class="badge" data-lang="en">Local-First · Bring Your Own Key · iOS + Windows</div>
+      <h1 data-lang="zh">把多场会议，织成一份真正可交付的项目报告</h1>
+      <h1 data-lang="en">Weave multiple meetings into deliverable project reports</h1>
+      <p class="lead" data-lang="zh">会译纪是一款面向咨询顾问、项目经理与跨境团队的隐私优先 AI 会议工具：iPhone 随身录音与实时字幕，Windows 桌面大屏精编与跨会议报告，所有数据与 API Key 均留在你的设备中。</p>
+      <p class="lead" data-lang="en">HuiYiJi is a privacy-first AI meeting suite for consultants, PMs, and global teams. Record on iPhone with live captions, refine and synthesize across dozens of meetings on Windows, and keep all recordings and API keys on your own devices.</p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2 data-lang="zh">本地隐私零中转</h2>
+        <h2 data-lang="en">Zero Developer Servers</h2>
+        <p data-lang="zh">无账号登录，无自有服务器收集。录音、纪要与 API Key 均仅保存在本地及系统钥匙串中。</p>
+        <p data-lang="en">No account required and no relay servers. Recordings, minutes, and API keys stay locally and inside your OS keychain.</p>
+      </div>
+      <div class="card">
+        <h2 data-lang="zh">多语种实时与翻译</h2>
+        <h2 data-lang="en">Multilingual by Design</h2>
+        <p data-lang="zh">iOS 26 原生离线实时字幕 + 苹果本地翻译，支持按需添加多语种对照并导出 Word。</p>
+        <p data-lang="en">On-device iOS 26 live captions and Apple local translation, plus unlimited extra translation languages and Word export.</p>
+      </div>
+      <div class="card">
+        <h2 data-lang="zh">跨会议项目报告</h2>
+        <h2 data-lang="en">Cross-Meeting Synthesis</h2>
+        <p data-lang="zh">将多场访谈汇总为带流程图与引用角标溯源的项目报告，并自动追踪跨会议待办事项。</p>
+        <p data-lang="en">Synthesize multiple interviews into structured project reports with diagrams, source citations, and cross-meeting action tracking.</p>
+      </div>
+    </section>
+
+    <footer>
+      <span data-lang="zh">© 2027 会译纪 · <a href="privacy.html">隐私政策</a> · <a href="support.html">技术支持与配置指引</a></span>
+      <span data-lang="en">© 2027 HuiYiJi · <a href="privacy.html">Privacy Policy</a> · <a href="support.html">Support &amp; Setup Guide</a></span>
+    </footer>
+  </div>
+  <script>
+    (function () {
+      const btn = document.getElementById('toggleLang');
+      function readSaved() {
+        try { return localStorage.getItem('hyj_site_lang'); } catch (_) { return null; }
+      }
+      function writeSaved(val) {
+        try { localStorage.setItem('hyj_site_lang', val); } catch (_) {}
+      }
+      function applyLang(lang) {
+        const isEn = (lang === 'en');
+        document.body.classList.toggle('en', isEn);
+        document.documentElement.lang = isEn ? 'en' : 'zh-Hans';
+        if (btn) btn.textContent = isEn ? '中文' : 'English';
+      }
+      const queryLang = new URLSearchParams(window.location.search).get('lang');
+      const saved = readSaved();
+      const initial = (queryLang === 'en' || queryLang === 'zh')
+        ? queryLang
+        : (saved === 'en' || saved === 'zh'
+          ? saved
+          : ((navigator.language || '').toLowerCase().startsWith('zh') ? 'zh' : 'en'));
+      applyLang(initial);
+      if (btn) {
+        btn.addEventListener('click', () => {
+          const next = document.body.classList.contains('en') ? 'zh' : 'en';
+          applyLang(next);
+          writeSaved(next);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
